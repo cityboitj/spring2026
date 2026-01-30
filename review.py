@@ -11,9 +11,9 @@ pen.pensize(2)                  # Set the width of the pen lines
 colors = ["red", "orange", "yellow", "green", "blue", "purple"]
 
 # Draw a colorful spiral pattern
-for i in range(150):            # Repeat 360 times
+for i in range(360):            # Repeat 360 times
     pen.pencolor(colors[i % 6])# Change color every loop, cycle through the 6 colors
     pen.forward(i * 2 / 3)      # Move forward more each time to make a spiral
-    pen.left(59)                # Turn left slightly to start curving
+    pen.left(156)                # Turn left slightly to start curving
 pen.hideturtle()                # Hide the turtle after drawing is done
 screen.mainloop()               # Keep the window open until it's manually closed
